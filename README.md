@@ -1,16 +1,17 @@
-## Hi there 👋
+# Yo, I'm Kristin-Strickland-564
 
-<!--
-**Kristin-Strickland-564/Kristin-Strickland-564** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer who loves painting
 
-Here are some ideas to get you started:
+Yo! Software architect — Lua — guitar & robotics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** OCaml, JavaScript & React, Go & Docker, C++, Python & FastAPI, Java & Kotlin
+
+**Spoken languages:** Learning Malay & Polish
+
+**On my radar:** self-hosting, APIs and side projects
+
+**Beyond code:** Never far from cats. Will happily debate editor themes.
+
+**A few things about me:** Game developer · Python & FastAPI.
+
+**Currently:** Building a tiny web service; Exploring distributed systems; Learning Go and Kotlin.
